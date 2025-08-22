@@ -1,0 +1,65 @@
+{
+  "restaurants": [
+    {
+      "id": "r1",
+      "name": "Green Spoon",
+      "address": "12 Orchard Lane"
+    },
+    {
+      "id": "r2",
+      "name": "Harvest Hub",
+      "address": "88 Market Street"
+    }
+  ],
+  "listings": [
+    {
+      "id": "l1",
+      "restaurantId": "r1",
+      "kind": "single",
+      "title": "Grilled Chicken Salad",
+      "description": "Fresh greens with grilled chicken, light dressing",
+      "nutrition": {
+        "calories": 420,
+        "protein": 32,
+        "carbs": 28,
+        "fat": 16,
+        "vitamins": [
+          "A",
+          "C",
+          "K"
+        ]
+      },
+      "originalPrice": 18.9,
+      "discountedPrice": 7.5,
+      "expiresAt": "2025-08-22T20:00:00"
+    },
+    {
+      "id": "l2",
+      "restaurantId": "r2",
+      "kind": "bundle",
+      "title": "Bento Bundle: Rice, Beans, Veg Stir Fry",
+      "description": "End of day combo, feeds 2",
+      "nutrition": {
+        "calories": 950,
+        "protein": 45,
+        "carbs": 140,
+        "fat": 20,
+        "vitamins": [
+          "B",
+          "C"
+        ]
+      },
+      "originalPrice": 29.9,
+      "discountedPrice": 10.0,
+      "expiresAt": "2025-08-22T20:00:00"
+    }
+  ],
+  "users": [
+    {
+      "id": "u1",
+      "name": "Alex"
+    }
+  ],
+  "purchases": [],
+  "intakeLogs": []
+}

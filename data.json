@@ -1,0 +1,172 @@
+{
+  "restaurants": [
+    {
+      "id": "r1",
+      "name": "Green Spoon",
+      "address": "12 Orchard Lane"
+    },
+    {
+      "id": "r2",
+      "name": "Harvest Hub",
+      "address": "88 Market Street"
+    }
+  ],
+  "listings": [
+    {
+      "id": "l1",
+      "restaurantId": "r1",
+      "kind": "single",
+      "title": "Grilled Chicken Salad",
+      "description": "Fresh greens with grilled chicken, light dressing",
+      "nutrition": {
+        "calories": 420,
+        "protein": 32,
+        "carbs": 28,
+        "fat": 16,
+        "vitamins": [
+          "A",
+          "C",
+          "K"
+        ]
+      },
+      "originalPrice": 18.9,
+      "discountedPrice": 7.5,
+      "expiresAt": "2025-08-22T20:00"
+    },
+    {
+      "id": "l2",
+      "restaurantId": "r2",
+      "kind": "bundle",
+      "title": "Bento Bundle: Rice, Beans, Veg Stir Fry",
+      "description": "End of day combo, feeds 2",
+      "nutrition": {
+        "calories": 950,
+        "protein": 45,
+        "carbs": 140,
+        "fat": 20,
+        "vitamins": [
+          "B",
+          "C"
+        ]
+      },
+      "originalPrice": 29.9,
+      "discountedPrice": 10,
+      "expiresAt": "2025-08-22T20:00"
+    },
+    {
+      "id": "0e4a6cfc-a1b1-4e37-86b7-eb383e30e528",
+      "restaurantId": "r1",
+      "kind": "single",
+      "title": "",
+      "description": "",
+      "nutrition": {
+        "calories": 0,
+        "protein": 0,
+        "carbs": 0,
+        "fat": 0,
+        "vitamins": [
+          ""
+        ]
+      },
+      "originalPrice": 0,
+      "discountedPrice": 0,
+      "expiresAt": "2025-08-23T00:05:17.618050"
+    },
+    {
+      "id": "aa4b54d5-c19e-4175-aa8d-6769d37f4972",
+      "restaurantId": "r1",
+      "kind": "single",
+      "title": "Wholegrain bread",
+      "description": "///",
+      "nutrition": {
+        "calories": 0,
+        "protein": 0,
+        "carbs": 0,
+        "fat": 0,
+        "vitamins": [
+          "cvbn"
+        ]
+      },
+      "originalPrice": 123,
+      "discountedPrice": 22,
+      "expiresAt": "2025-08-23T04:57:30.527189"
+    },
+    {
+      "id": "7f2aafa5-e9cf-41f1-825d-89c67c05a14c",
+      "restaurantId": "r1",
+      "kind": "single",
+      "title": "",
+      "description": "",
+      "nutrition": {
+        "calories": 0,
+        "protein": 0,
+        "carbs": 0,
+        "fat": 0,
+        "vitamins": [
+          ""
+        ]
+      },
+      "originalPrice": 0,
+      "discountedPrice": 0,
+      "expiresAt": "2025-08-23T05:42:58.263943"
+    }
+  ],
+  "users": [
+    {
+      "id": "u1",
+      "name": "Alex"
+    }
+  ],
+  "purchases": [
+    {
+      "id": "53d90b82-eb8a-4372-8d7b-06158ae0b0d5",
+      "userId": "u1",
+      "listingId": "l1",
+      "spent": 7.5,
+      "saved": 11.4,
+      "timestamp": "2025-08-22T19:49:20.902042"
+    },
+    {
+      "id": "b8c431ee-3f14-4a00-b92c-65129f332bc5",
+      "userId": "u1",
+      "listingId": "aa4b54d5-c19e-4175-aa8d-6769d37f4972",
+      "spent": 22,
+      "saved": 101,
+      "timestamp": "2025-08-23T00:57:34.351672"
+    },
+    {
+      "id": "beb3c4e7-da46-4cb5-bc14-4bfd6ae36040",
+      "userId": "u1",
+      "listingId": "7f2aafa5-e9cf-41f1-825d-89c67c05a14c",
+      "spent": 0,
+      "saved": 0,
+      "timestamp": "2025-08-23T01:43:05.247209"
+    },
+    {
+      "id": "30ce89a1-e06e-4eaf-b2a8-51ec14466300",
+      "userId": "u1",
+      "listingId": "aa4b54d5-c19e-4175-aa8d-6769d37f4972",
+      "spent": 22,
+      "saved": 101,
+      "timestamp": "2025-08-23T02:20:40.944190"
+    }
+  ],
+  "intakeLogs": [
+    {
+      "id": "36322dd3-b77a-4008-b2a3-3b71bf3f005e",
+      "userId": "u1",
+      "title": "Custom Item",
+      "calories": 0,
+      "takenAt": "2025-08-22T19:50:06.030046",
+      "category": "Balanced"
+    },
+    {
+      "id": "fabf60c3-703a-4498-a55d-8abe88fd2c90",
+      "userId": "u1",
+      "title": "Custom Item",
+      "calories": 0,
+      "takenAt": "2025-08-23T00:47:32.851456",
+      "category": "Balanced"
+    }
+  ]
+}
